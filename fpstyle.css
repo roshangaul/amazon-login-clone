@@ -1,0 +1,63 @@
+.logo{
+  display: flex;
+  justify-content: center;
+}
+.logo img{
+  height: 175px;
+}
+
+body{
+  font-family: 'PT Sans', sans-serif;
+  border:none;
+  outline: none;
+  }
+.forgot{
+  border: 1px solid rgba(0,0,0,.15);
+  padding: 20px;
+  margin: 20px;
+  border-radius: 5px;
+  max-width: 380px;
+  margin: 20px auto;
+  transform: translateY(-50px);
+}
+
+p{
+  font-weight: 800;
+}
+
+.password{
+  width: 97%;
+  font-size: 16px;
+  padding: 4px;
+  border-radius: 4px;
+}
+
+.password:hover{
+  box-shadow: 0 0 0 2px rgba(228, 121, 17, 0.5);
+  outline:none;
+  border: 4px;
+}
+.ChangePass{
+  width: 100%;
+  padding: 8px;
+  border-radius: 4px;
+  margin-top: 20px;
+  background-color: #ffce12;
+  font-weight: 600;
+}
+
+.ChangePass:hover{
+  background-color: #f0c000;
+
+}
+
+.tac{
+  font-weight: 500;
+  padding: 8px;
+}
+
+a{
+  text-decoration: none;
+  color: rgb(55, 165, 255);
+  font-weight: 550;
+}

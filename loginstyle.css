@@ -1,0 +1,119 @@
+.logo{
+  display: flex;
+  justify-content: center;
+  background-color: #146EB4;
+  padding: 0px;
+}
+.logo img{
+  height: 175px;
+}
+
+h1{
+  font-family: 'PT Sans', sans-serif;
+  font-weight: 100;
+}
+
+p{
+  font-family: 'PT Sans', sans-serif;
+  font-weight: 800;
+}
+
+body{
+border: none;
+outline: none;
+font-family: 'PT Sans', sans-serif;
+}
+
+.Login-box {
+  max-width: 380px;   /* Amazon is ~350–380px */
+  margin: 20px auto;  /* centers horizontally */
+  padding: 20px;
+  transform: translateY(-50px);
+  border: 1px solid rgba(0,0,0,.15);
+  border-radius: 8px;
+  margin-bottom: auto;
+  background: #fff;
+}
+
+
+.uid{
+  color: #000;
+  font-size: 14px;
+  width: 95%;
+  padding: 8px;
+  border-radius: 4px;
+  border: 2px solid;
+}
+
+.uid:hover{
+  box-shadow: 0 0 0 2px rgba(228, 121, 17, 0.5);
+  outline:none;
+  border: 4px;
+}
+
+
+a{
+  text-decoration: none;
+  color: rgb(55, 165, 255);
+  font-weight: 550;
+}
+
+.seperate{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.seperate p{
+  margin: 0;
+}
+.submit{
+  position:relative;
+  transform: translateY(20px);
+  background-color: #ffce12;
+  width: 100%;
+  font-size: 18px;
+  border-radius: 5px;
+  padding: 8px auto;
+  margin-bottom: 34px;
+  align-content: center;
+  color: #343434;
+}
+
+
+.divider{
+  display: flex;
+  align-items: center;
+  color: #767676;
+  margin: 20px 0;
+  text-align: center;
+
+}
+
+.divider::before,
+.divider::after{
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #e7e7e7;
+}
+
+.divider::before{
+  margin-right: 10px;
+}
+.divider::before{
+  margin-left: 10px;
+}
+
+.newacc{
+  width: 100%;
+  padding: 8px;
+  font-size: 16px;
+}
+.id{
+  transform: translateY(10px);
+}
+
+.field{
+  margin-bottom: 18px;
+}
+
